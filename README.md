@@ -42,9 +42,9 @@
 
 ```mermaid
 flowchart TD
-    A["First run: input() &#40;api_id, api_hash&#41;"] --> B["api.dbm<br/>credential cache"]
+    A["First run: input() (api_id, api_hash)"] --> B["api.dbm<br/>credential cache"]
     B --> C["Pyrogram Client<br/>session name: my_account"]
-    C --> D["app.get_dialogs&#40;&#41;<br/>one pass over the account"]
+    C --> D["app.get_dialogs()<br/>one pass over the account"]
     D --> E{"dialog.chat.type"}
     E -->|SUPERGROUP| F1["supergroups.txt"]
     E -->|GROUP| F2["groups.txt"]
